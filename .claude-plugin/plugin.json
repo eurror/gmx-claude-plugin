@@ -1,0 +1,23 @@
+{
+  "name": "gmx-mail",
+  "version": "1.0.0",
+  "description": "Read and manage GMX mail over IMAP.",
+  "author": { "name": "eurror", "url": "https://github.com/eurror" },
+  "homepage": "https://github.com/eurror/gmx-mail-plugin",
+  "repository": "https://github.com/eurror/gmx-mail-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["gmx", "mail", "email", "imap", "mcp"],
+  "userConfig": {
+    "gmx_email": {
+      "type": "string",
+      "title": "GMX email address",
+      "description": "Your GMX address, e.g. you@gmx.com"
+    },
+    "gmx_password": {
+      "type": "string",
+      "title": "GMX password or app password",
+      "description": "Use an application-specific password if 2FA is enabled.",
+      "sensitive": true
+    }
+  }
+}

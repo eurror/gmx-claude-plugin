@@ -1,0 +1,14 @@
+{
+  "name": "gmx-mail-marketplace",
+  "owner": { "name": "eurror" },
+  "plugins": [
+    {
+      "name": "gmx-mail",
+      "source": "./",
+      "description": "Read and manage GMX mail over IMAP.",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "keywords": ["gmx", "mail", "imap"]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "gmx-mail": {
+    "command": "python3",
+    "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"],
+    "env": {
+      "GMX_EMAIL": "${user_config.gmx_email}",
+      "GMX_PASSWORD": "${user_config.gmx_password}"
+    }
+  }
+}
